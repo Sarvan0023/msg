@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    background:#2b002b;
+    text-align: center;
+    font-family: Arial;
+    overflow: hidden;
+}
+.top-buttons{
+    margin-top: 20px;
+}
+button{
+ font-size: 30px;
+    padding: 10px 20px;
+    margin:  10px;
+    cursor: pointer;
+}
+.game-area{
+    position: relative;
+    height: 80vh;
+}
+.person {
+    margin-top: 50px;
+    width: 250px;
+}
+.shake {
+    animation: shake 0.3s;
+}
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(10px); }
+    75% { transform: translateX(-10px); }
+    100% { transform: translateX(0); }
+}
+.angry {
+    filter:hue-rotate(-50deg) brightness(1.2) ;
+}
+#effect {
+    position: absolute;
+    font-size: 60px;
+    top: 40%;
+    left: -100px;
+    transition: 0.5s linear;
+   
+}
+.heart {
+    position: absolute;
+    font-size: 40px;
+ animation: floatUp 2s linear forwards  ;
+}
+@keyframes floatUp {
+   from { transform: translateY(0); opacity: 1; }
+   to { transform: translateY(-100px); opacity: 0; }
+}
